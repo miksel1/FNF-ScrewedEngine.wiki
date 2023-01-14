@@ -1,6 +1,6 @@
 # Chart Editor features and that
 
-- Customizable description events colors.
+- [Customizable description events colors.](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Chart-Editor#customizable-description-events-colors)
 
 
 ## Customizable description events colors.
