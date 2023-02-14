@@ -2,7 +2,7 @@
 Yeah baby, (documentation still wip)
 
 ## How to enter it
-Type "terminal" in the Main Menu
+Type `terminal` in the Main Menu
 
 ## How to use it
 If you wanna make a mod, you’ll need to make (or edit) a `.txt` file in the `data` named `terminalCharactersList.txt` and then type there all of your characters. 
@@ -13,6 +13,7 @@ So the file directory would be like this:<br>
 
 Then, use one of these for your character’s **action**:
 - [Play Song (`song`)](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#playing-a-song)
+- [Open URL (`openurl`)](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#action-playing-a-song)
 
 <br>
 
@@ -28,17 +29,37 @@ In your txt file, add a new line like this:<br>
 
 <br>
 
+
+<!--
+[**Description**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=Example%3A-,description,-%3A%20The%20description%20of)
+
+[**Action name**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=of%20the%20action.-,action%20name,-%3A%20The%20action%20declaration)
+
+[**Arguments**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=action%20declaration%20(String).-,arguments,-%3A%20Optional%20arguments%20for)
+-->
+
+
 ### Example:
 **Description**: The description of the action.<br>
-**Action name**: The action declaration (String).<br>
+**Action name**: The action declaration (**String**).<br>
 **Arguments**: Optional arguments for the engine to specify.<br>
 
+
 ### (Action) Playing a song
-**Description**: Plays a song at a specified difficulty.<br>
-**Action name**: `song`<br>
-**Arguments**: `difficulty` (MUST BE A **NUMBER**, **STILL WIP**)<br>
+[**Description**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=Example%3A-,description,-%3A%20The%20description%20of) Plays a song at a specified difficulty.<br>
+[**Action name**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=of%20the%20action.-,action%20name,-%3A%20The%20action%20declaration) `song`<br>
+[**Arguments**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=action%20declaration%20(String).-,arguments,-%3A%20Optional%20arguments%20for) `difficulty` (MUST BE A **NUMBER**, **STILL WIP**)<br>
+
 
 ### (Action) Open URL
-**Description**: Opens an specified URL.<br>
-**Action name**: `openurl`<br>
-**Arguments**: `link` (**String**)
+[**Description**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=Example%3A-,description,-%3A%20The%20description%20of) Opens an specified URL.<br>
+[**Action name**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=of%20the%20action.-,action%20name,-%3A%20The%20action%20declaration) `openurl`<br>
+[**Arguments**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=action%20declaration%20(String).-,arguments,-%3A%20Optional%20arguments%20for) `link` (**String**)
+
+
+### (Action) Open URL and close game
+[**Description**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=Example%3A-,description,-%3A%20The%20description%20of) Opens the specified URL and after a specific amount of seconds crash the game.<br>
+[**Action name**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=of%20the%20action.-,action%20name,-%3A%20The%20action%20declaration) `openurl and explode`<br>
+[**Arguments**:](https://github.com/miksel1/FNF-ScrewedEngine/wiki/Terminal-State#:~:text=action%20declaration%20(String).-,arguments,-%3A%20Optional%20arguments%20for)
+- URL (**String**): The URL to open.
+- Seconds (**Float**): Amount of seconds to wait before closing the game.
